@@ -16,7 +16,7 @@
 
 ## 🌐 Contatos
 <p align="left">
-  <a href="https://gyazo.com/cac906e60b338f597402af3eefec23de">
+  <a href="https://gyazo.com/6bc1692b6912d996ec5c1fe1eea04a55">
     <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="discord logo" />
   </a>
   <a href="https://www.linkedin.com/in/redellen-junior-51a110331/">
